@@ -13,16 +13,7 @@ export default defineConfig({
 			description: "local-first collaborative malleable software environment",
 			storagePrefix: "patchwork.inkandswitch.com",
 			server: core ? {fs: {allow: [root, core]}} : undefined,
-			keyhive:
-				process.env.KEYHIVE === "true"
-					? {
-							syncServer:
-								process.env.KEYHIVE_SYNC_SERVER === "true"
-									? "keyhive"
-									: "subduction",
-							useIdFactory: false
-						}
-					: undefined,
+			keyhive: false,
 			themeColor: {light: "#f8f8f8", dark: "#181e24"},
 			icons: {
 				source: process.env.PATCHWORK_FAVICON ?? "public/patchwork.svg",
