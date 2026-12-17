@@ -12,11 +12,11 @@ importers:
   .:
     dependencies:
       '@inkandswitch/patchwork':
-        specifier: ^0.11.1
-        version: 0.11.1(@types/node@20.19.43)(solid-js@1.9.20)(vite@8.3.8(@types/node@20.19.43))(ws@8.23.2)
+        specifier: ^0.12.0
+        version: 0.12.0(@types/node@20.19.43)(solid-js@1.9.21)(vite@8.3.8(@types/node@20.19.43))(ws@8.23.2)
       '@inkandswitch/patchwork-pkg-base':
-        specifier: ^0.0.197
-        version: 0.0.197
+        specifier: ^0.0.202
+        version: 0.0.202
     devDependencies:
       '@inkandswitch/patchwork-e2e':
         specifier: ^0.2.5
@@ -109,28 +109,28 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-nGPXppzb7B36vODBqBx7S0pgQZmJL10sI/pXm6XJiyeI1t1BkX35aCYDJYJqGJKEQuiAWsGXqyg5Ivsrm8jjFA==}
+  '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-FKQYwDE3MAsMhsBJETXkhMdsCv+KN4i08peUbhJ7N/H76rNFcrhCcm8J6VSOkOBxc/BuegqCLH3+Ktpm7b1HFQ==}
     engines: {node: '>=22.13'}
 
-  '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-6w6CE1bLZVFXhNLKy1PmmTq1BTfBhCXSfnhMYXXENi66HeFXdhmxtKcEyo9HY+Q0PCeIwatQX/HVLX+f0x1A/w==}
+  '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-2VapI5GwJHjwMOA+F6NHO+b0v94ofBHe3sVDUIEDWbRVDur2i6fxw9NVkm4skNlb5BdEsFS0ts8uKGDNIZPsHw==}
     engines: {node: '>=22.13'}
 
-  '@chee/automerge-repo-network-websocket@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-p8mHE9+TqPpzvdyOvjKiSatVAtar6orn8E7mtckGWNQM74sC/hqKh84i8fIuo5n+MwxYRJKdxadPitzWLIWV1Q==}
+  '@chee/automerge-repo-network-websocket@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-X0dMEIbSHtlE7XpJipP2DuCr2pUNW3dwdjMm5XkQw1JQu5kiZhpyAwkObEgA+6TSUNIlmrld4bR2XeIJdoMZMQ==}
     engines: {node: '>=22.13'}
 
-  '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-+yEdAvsjPER6hSu1JhtLs1zyNIhsUe2cYMKsXaThH+a2mv+JDut3f1AyrSsFQYBvMh3n3JbVpO6NXiuSISMsDg==}
+  '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-1tNflpdYlUR1RZj9AwD70Zs/GtnjGV9mHxz2pqYSjSlxxVfPG2697lwPvFrCB+NQYxeBZwYtBtocMt16WzkgYA==}
     engines: {node: '>=22.13'}
 
-  '@chee/automerge-repo@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-hRhkW/DvbSP8Zb+seRMRxk3saz3v1jltjoUjDhs0/6AEy/UnOritB9D8/vjjZkPWyKSOLBIJ95q8zYdl9zTAbw==}
+  '@chee/automerge-repo@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-7zqfPe0bJumWUKk+O4ocaJfAhXcNqqQmF+Wa1J+dzTclb78xePM1aipJsMMjXCUhTmKAGH3i0kDFNb1gW2AG4A==}
     engines: {node: '>=22.13'}
 
-  '@chee/automerge-vanillajs@2.6.0-rabbit.1':
-    resolution: {integrity: sha512-k4TltdvFIw0MP1V6+vXUV0GeVu/Ief91Rh8PyHWE1NQ4ajd9QtZ+FlFZjbmS36TrzsVoKthPhPgupIfiXY7TlQ==}
+  '@chee/automerge-vanillajs@2.6.0-rabbit.2':
+    resolution: {integrity: sha512-AQQLwrvX5aWsOxWwg61WpCO2GSD14a8saPY93+iuT/Ic5rP7hduDLFEKEGwDBXx+RTmVVx5U7CFRkEcuquwELw==}
     engines: {node: '>=22.13'}
 
   '@codemirror/commands@6.11.2':
@@ -466,13 +466,13 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@inkandswitch/patchwork-bootloader@0.9.9':
-    resolution: {integrity: sha512-QO9ujNf/0DlsUEJjUOPp45kyAv6Lwzmsud6B7u4nJjC+zKHW0fYv3BeU2eughZ7rW8YoyQ2YLzSY0+ZxejJP4A==}
+  '@inkandswitch/patchwork-bootloader@0.9.11':
+    resolution: {integrity: sha512-MwUf1vdzZN3QvthGWa8oujj4rc0z0jTrPUK9svpSEGd5IQT71yJR6PGa32oeYWp5rLr17Qzg6XsTHzVZCMmDrg==}
     peerDependencies:
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': npm:@chee/automerge-repo@2.6.0-rabbit.1
+      '@automerge/automerge-repo': npm:@chee/automerge-repo@2.6.0-rabbit.2
       '@automerge/automerge-repo-keyhive': 0.8.0-alpha.1
-      '@automerge/vanillajs': npm:@chee/automerge-vanillajs@2.6.0-rabbit.1
+      '@automerge/vanillajs': npm:@chee/automerge-vanillajs@2.6.0-rabbit.2
     peerDependenciesMeta:
       '@automerge/automerge':
         optional: true
@@ -487,14 +487,13 @@ packages:
     resolution: {integrity: sha512-6TOqZRh0qJEpTp8e40Z8is091FFqn5m1L6TPAmWLmv5X75A8u2DpcHmwgX3/Ta7vLpe4LmM+W1sTrnSz/8I7bA==}
     hasBin: true
 
-  '@inkandswitch/patchwork-elements@6.2.3':
-    resolution: {integrity: sha512-1PT4Kmf93B2blHeZM7B+F/95hEC8V1vif1fNdnR6JfZ3qR/aBU2VBMZiNAmSCejwpYJj7yyXIkI8fVVhQygkkQ==}
+  '@inkandswitch/patchwork-elements@6.3.0':
+    resolution: {integrity: sha512-gH6HMM70ZcDHYVUaDyyLGy3EUCFDDcNwM+2VETnwFanpiVSTV4DCCdDQsuDdOwm8OBs3sPvhZSiKATe6v2IHyA==}
     peerDependencies:
       '@automerge/automerge': 3.5.0
       '@automerge/automerge-repo': '*'
       '@automerge/automerge-repo-keyhive': '*'
-      '@inkandswitch/patchwork-filesystem': ^0.2.19
-      '@inkandswitch/patchwork-plugins': ^1.2.7
+      '@inkandswitch/patchwork-filesystem': ^0.2.24
       '@inkandswitch/patchwork-providers': ^0.5.5
       '@types/react': '*'
       react: '*'
@@ -509,29 +508,30 @@ packages:
       solid-js:
         optional: true
 
-  '@inkandswitch/patchwork-filesystem@0.2.23':
-    resolution: {integrity: sha512-19khIJmmfqBNUpUQVSDvyQVkN9G0G5hxamXu9dYhzVg3Ju9xSvnEG7G83Xe3zaVDgOxgg6hIQCOdIpUCUn14Pg==}
+  '@inkandswitch/patchwork-filesystem@0.2.24':
+    resolution: {integrity: sha512-95Ief551l+I96d9EmZNIXUwgWYPHLIvtfhIHUunzapYaNyayYgnUR71CivlnVYSUoO4c0G2QsNxpnUBRLrYkcw==}
     peerDependencies:
       '@automerge/automerge': 3.5.0
       '@automerge/automerge-repo': '*'
 
-  '@inkandswitch/patchwork-pkg-base@0.0.197':
-    resolution: {integrity: sha512-/eWHrLSsEYh7vD+L/heBSqysLfKflNkri9K3HHLnWADL1O6EJJh5wDasp6Nqk/BUsCqIohZczn4ClOI6YiAsog==}
+  '@inkandswitch/patchwork-pkg-base@0.0.202':
+    resolution: {integrity: sha512-MHxFBnbDoANgBBgB2WZUyOUUyMkxbHIkLb5XyTAU3hwF92Dor948ovbzAVGEMI/3sprE5PikDO6XSiJv/JyqvQ==}
 
-  '@inkandswitch/patchwork-plugins@1.2.9':
-    resolution: {integrity: sha512-wpanzMiqrqMw1b0EWBB9RNSxpiKB4HSwRrkKuW653CfQT0+7M3bcBBsShfER+ADxrVvpg8Y+0YtqoCGVRDg1ug==}
+  '@inkandswitch/patchwork-plugins@1.2.10':
+    resolution: {integrity: sha512-90lSmRJXS4HAKDSgXCFTHNMqoxovJ6ned5fyuVHfAdHGyt6zUYl7Xd/VXWAvhyJ7/BFgeeL1JRIs+ofhITXHUw==}
     peerDependencies:
       '@automerge/automerge': 3.5.0
       '@automerge/automerge-repo': '*'
-      '@inkandswitch/patchwork-filesystem': ^0.2.22
+      '@inkandswitch/patchwork-elements': ^6.3.0
+      '@inkandswitch/patchwork-filesystem': ^0.2.24
 
   '@inkandswitch/patchwork-providers@0.5.5':
     resolution: {integrity: sha512-yD7vCwDeHbUKDcD2szthqx77RzUWEp3S3aMoN7IPPwYyCWJSeq+9/hlJ4WGD4d6NUP2P6mIkdjmdcVHOQVmuAA==}
     peerDependencies:
       '@automerge/automerge-repo': '*'
 
-  '@inkandswitch/patchwork@0.11.1':
-    resolution: {integrity: sha512-/o0UcxMrLYk+dTTpmEX+IKeYvuqHnZ01f9ubS2Z+rQzB1zPjMjUIFNPn0Lka1m8wcAS4hzSnJYmOskaj7kQZww==}
+  '@inkandswitch/patchwork@0.12.0':
+    resolution: {integrity: sha512-hj7s7H1/QuoG24wwNUlEo6pV41O4J3X51euSPgD7dhGjkjekua6aQwe4hLdtxVmFFsYoux7FwUYZD9NUQ+42/w==}
 
   '@keyhive/keyhive@0.3.0-alpha.1':
     resolution: {integrity: sha512-2MsnK989GTGR+j+2LwyiekeaXYAWcBUY5Em4b6nVOLRmLJn/rtdgaB9EfOi52gkxW0TqAi3njrHXX0eJBdoxXA==}
@@ -545,8 +545,8 @@ packages:
   '@lezer/highlight@1.2.5':
     resolution: {integrity: sha512-O1GMVKgtf5YspFaRzpmqkVgMtIk2HG9uMAbH6wdAIdNh3TVzCsch/+cRi+6l2//UGDKe6NB9BW3cvuR5ezMQ0w==}
 
-  '@lezer/lr@1.4.13':
-    resolution: {integrity: sha512-Ez6qF9rXdnR/7hTcA6kHq1uTcPV+17hyUFjiHBVYNi0a81TgbkC0SwiNvxcuUMkvX7phuhTHo+QAXh9L2kjGdg==}
+  '@lezer/lr@1.4.14':
+    resolution: {integrity: sha512-f1RBJ41YrcpBXZZyQ29T47mF0QiMlkyPzmAfjejqBIl4pbtsF2lXMVcxI6KR4JjDvT4Jn3Jl2KlQECP74L8r3Q==}
 
   '@marijn/find-cluster-break@1.0.4':
     resolution: {integrity: sha512-Wy0V7+SGUjnF9/TkiM1hKVDPj7jKXduPNboMVtHTA8dySMURWqfg/JZ9E2Sq8JgSJmkl7k7Qe9FLeMSrSraWmQ==}
@@ -903,8 +903,8 @@ packages:
       '@types/node':
         optional: true
 
-  solid-js@1.9.20:
-    resolution: {integrity: sha512-7zEbPxRU5/hHX8O/rYtQ34p/wq44w09gv0u4+myOW5Ode8unKhoG5FbcGlqRXKqqDuDW9yOJ1OXoHgUUl/1f3Q==}
+  solid-js@1.9.21:
+    resolution: {integrity: sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ==}
 
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
@@ -1154,26 +1154,26 @@ snapshots:
   '@cbor-extract/cbor-extract-win32-x64@2.2.3':
     optional: true
 
-  '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.1':
+  '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.2':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.1':
+  '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.2':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
       eventemitter3: 5.0.4
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@chee/automerge-repo-network-websocket@2.6.0-rabbit.1':
+  '@chee/automerge-repo-network-websocket@2.6.0-rabbit.2':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
       cbor-x: 1.6.9
       debug: 4.4.3
       eventemitter3: 5.0.4
@@ -1183,15 +1183,15 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.1':
+  '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.2':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@chee/automerge-repo@2.6.0-rabbit.1':
+  '@chee/automerge-repo@2.6.0-rabbit.2':
     dependencies:
       '@automerge/automerge': 3.5.0
       '@automerge/automerge-subduction': 0.21.0
@@ -1209,13 +1209,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@chee/automerge-vanillajs@2.6.0-rabbit.1':
+  '@chee/automerge-vanillajs@2.6.0-rabbit.2':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-network-broadcastchannel': '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-network-messagechannel': '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-network-websocket': '@chee/automerge-repo-network-websocket@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-network-broadcastchannel': '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-network-messagechannel': '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-network-websocket': '@chee/automerge-repo-network-websocket@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.2'
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -1235,7 +1235,7 @@ snapshots:
       '@codemirror/view': 6.44.3
       '@lezer/common': 1.5.7
       '@lezer/highlight': 1.2.5
-      '@lezer/lr': 1.4.13
+      '@lezer/lr': 1.4.14
       style-mod: 4.1.5
 
   '@codemirror/state@6.7.6':
@@ -1450,33 +1450,33 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@inkandswitch/patchwork-bootloader@0.9.9(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@chee/automerge-vanillajs@2.6.0-rabbit.1)':
+  '@inkandswitch/patchwork-bootloader@0.9.11(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@chee/automerge-vanillajs@2.6.0-rabbit.2)':
     dependencies:
-      '@automerge/automerge-repo-network-broadcastchannel': '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-network-messagechannel': '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-network-websocket': '@chee/automerge-repo-network-websocket@2.6.0-rabbit.1'
-      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.1'
+      '@automerge/automerge-repo-network-broadcastchannel': '@chee/automerge-repo-network-broadcastchannel@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-network-messagechannel': '@chee/automerge-repo-network-messagechannel@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-network-websocket': '@chee/automerge-repo-network-websocket@2.6.0-rabbit.2'
+      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.2'
       '@automerge/automerge-subduction': 0.21.0
       '@codemirror/commands': 6.11.2
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
       '@codemirror/view': 6.44.3
-      '@inkandswitch/patchwork-elements': 6.2.3(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))(@inkandswitch/patchwork-plugins@1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.1))(solid-js@1.9.20)
-      '@inkandswitch/patchwork-filesystem': 0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)
-      '@inkandswitch/patchwork-plugins': 1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))
-      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.1)
+      '@inkandswitch/patchwork-elements': 6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21)
+      '@inkandswitch/patchwork-filesystem': 0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)
+      '@inkandswitch/patchwork-plugins': 1.2.10(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-elements@6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21))(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))
+      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.2)
       '@keyhive/keyhive': 0.6.0
       '@types/debug': 4.1.13
       debug: 4.4.3
       resolve.exports: 2.0.4
       service-worker-types: '@types/serviceworker@0.0.153'
-      solid-js: 1.9.20
+      solid-js: 1.9.21
       tinyargs: 0.1.4
     optionalDependencies:
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
       '@automerge/automerge-repo-keyhive': 0.8.0-alpha.1(ws@8.23.2)
-      '@automerge/vanillajs': '@chee/automerge-vanillajs@2.6.0-rabbit.1'
+      '@automerge/vanillajs': '@chee/automerge-vanillajs@2.6.0-rabbit.2'
     transitivePeerDependencies:
       - '@types/react'
       - bufferutil
@@ -1488,37 +1488,38 @@ snapshots:
     dependencies:
       '@playwright/test': 1.59.1
 
-  '@inkandswitch/patchwork-elements@6.2.3(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))(@inkandswitch/patchwork-plugins@1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.1))(solid-js@1.9.20)':
+  '@inkandswitch/patchwork-elements@6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21)':
     dependencies:
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
-      '@inkandswitch/patchwork-filesystem': 0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)
-      '@inkandswitch/patchwork-plugins': 1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))
-      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.1)
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
+      '@inkandswitch/patchwork-filesystem': 0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)
+      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.2)
       debug: 4.4.3
     optionalDependencies:
       '@automerge/automerge-repo-keyhive': 0.8.0-alpha.1(ws@8.23.2)
-      solid-js: 1.9.20
+      solid-js: 1.9.21
     transitivePeerDependencies:
       - supports-color
 
-  '@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)':
+  '@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)':
     dependencies:
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
       debug: 4.4.3
+      eventemitter3: 5.0.4
       resolve.exports: 2.0.4
     transitivePeerDependencies:
       - supports-color
 
-  '@inkandswitch/patchwork-pkg-base@0.0.197': {}
+  '@inkandswitch/patchwork-pkg-base@0.0.202': {}
 
-  '@inkandswitch/patchwork-plugins@1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))':
+  '@inkandswitch/patchwork-plugins@1.2.10(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-elements@6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21))(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))':
     dependencies:
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
-      '@inkandswitch/patchwork-filesystem': 0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)
-      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.1)
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
+      '@inkandswitch/patchwork-elements': 6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21)
+      '@inkandswitch/patchwork-filesystem': 0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)
+      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.2)
       '@types/debug': 4.1.13
       '@types/node': 20.19.43
       debug: 4.4.3
@@ -1527,11 +1528,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.1)':
+  '@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2)':
     dependencies:
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
 
-  '@inkandswitch/patchwork@0.11.1(@types/node@20.19.43)(solid-js@1.9.20)(vite@8.3.8(@types/node@20.19.43))(ws@8.23.2)':
+  '@inkandswitch/patchwork@0.12.0(@types/node@20.19.43)(solid-js@1.9.21)(vite@8.3.8(@types/node@20.19.43))(ws@8.23.2)':
     dependencies:
       '@ark-0.6/automerge-repo': '@automerge/automerge-repo@2.6.0-subduction.48'
       '@ark-0.6/automerge-repo-keyhive': '@automerge/automerge-repo-keyhive@0.6.0-alpha.1(ws@8.23.2)'
@@ -1543,16 +1544,15 @@ snapshots:
       '@ark-0.6/keyhive': '@keyhive/keyhive@0.3.0-alpha.1'
       '@ark-0.6/vanillajs': '@automerge/vanillajs@2.6.0-subduction.48'
       '@automerge/automerge': 3.5.0
-      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.1'
+      '@automerge/automerge-repo': '@chee/automerge-repo@2.6.0-rabbit.2'
       '@automerge/automerge-repo-keyhive': 0.8.0-alpha.1(ws@8.23.2)
-      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.1'
+      '@automerge/automerge-repo-storage-indexeddb': '@chee/automerge-repo-storage-indexeddb@2.6.0-rabbit.2'
       '@automerge/automerge-subduction': 0.21.0
-      '@automerge/vanillajs': '@chee/automerge-vanillajs@2.6.0-rabbit.1'
-      '@inkandswitch/patchwork-bootloader': 0.9.9(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@chee/automerge-vanillajs@2.6.0-rabbit.1)
-      '@inkandswitch/patchwork-elements': 6.2.3(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))(@inkandswitch/patchwork-plugins@1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.1))(solid-js@1.9.20)
-      '@inkandswitch/patchwork-filesystem': 0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)
-      '@inkandswitch/patchwork-plugins': 1.2.9(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1)(@inkandswitch/patchwork-filesystem@0.2.23(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.1))
-      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.1)
+      '@automerge/vanillajs': '@chee/automerge-vanillajs@2.6.0-rabbit.2'
+      '@inkandswitch/patchwork-bootloader': 0.9.11(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@chee/automerge-vanillajs@2.6.0-rabbit.2)
+      '@inkandswitch/patchwork-elements': 6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.2))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21)
+      '@inkandswitch/patchwork-filesystem': 0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)
+      '@inkandswitch/patchwork-providers': 0.5.5(@chee/automerge-repo@2.6.0-rabbit.2)
       '@types/debug': 4.1.13
       debug: 4.4.3
       esbuild: 0.23.1
@@ -1580,7 +1580,7 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.7
 
-  '@lezer/lr@1.4.13':
+  '@lezer/lr@1.4.14':
     dependencies:
       '@lezer/common': 1.5.7
 
@@ -1897,7 +1897,7 @@ snapshots:
       '@img/sharp-win32-x64': 0.35.6
       '@types/node': 20.19.43
 
-  solid-js@1.9.20:
+  solid-js@1.9.21:
     dependencies:
       csstype: 3.2.3
       seroval: 1.6.12
