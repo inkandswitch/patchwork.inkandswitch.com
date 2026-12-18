@@ -15,8 +15,8 @@ importers:
         specifier: ^0.12.0
         version: 0.12.0(@types/node@20.19.43)(solid-js@1.9.21)(vite@8.3.8(@types/node@20.19.43))(ws@8.23.3)
       '@inkandswitch/patchwork-pkg-base':
-        specifier: ^0.0.205
-        version: 0.0.205
+        specifier: ^0.0.210
+        version: 0.0.210
     devDependencies:
       '@inkandswitch/patchwork-e2e':
         specifier: ^0.2.5
@@ -514,8 +514,8 @@ packages:
       '@automerge/automerge': 3.5.0
       '@automerge/automerge-repo': '*'
 
-  '@inkandswitch/patchwork-pkg-base@0.0.205':
-    resolution: {integrity: sha512-acjdO6RXXkP/tZXnvGPQam8uvBtEntjInSFBe/hV3EVv+ISDPg9+RTIkOEH3CJ263Sqz7i5M+vSCCOaZq7MVVg==}
+  '@inkandswitch/patchwork-pkg-base@0.0.210':
+    resolution: {integrity: sha512-HiVxErVKSK+dsbvvHoDtJAmt+sYL9aIQOnw98bnxprwPG50AW1sNoHtrpOfv5u1QZnVJvCO6sfF75dA3xW4whw==}
 
   '@inkandswitch/patchwork-plugins@1.2.10':
     resolution: {integrity: sha512-90lSmRJXS4HAKDSgXCFTHNMqoxovJ6ned5fyuVHfAdHGyt6zUYl7Xd/VXWAvhyJ7/BFgeeL1JRIs+ofhITXHUw==}
@@ -1511,7 +1511,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@inkandswitch/patchwork-pkg-base@0.0.205': {}
+  '@inkandswitch/patchwork-pkg-base@0.0.210': {}
 
   '@inkandswitch/patchwork-plugins@1.2.10(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-elements@6.3.0(@automerge/automerge-repo-keyhive@0.8.0-alpha.1(ws@8.23.3))(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2)(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))(@inkandswitch/patchwork-providers@0.5.5(@chee/automerge-repo@2.6.0-rabbit.2))(solid-js@1.9.21))(@inkandswitch/patchwork-filesystem@0.2.24(@automerge/automerge@3.5.0)(@chee/automerge-repo@2.6.0-rabbit.2))':
     dependencies:
